@@ -17,7 +17,7 @@
     "prepublishOnly": "npm run build && npm run check:package && npm run release-package"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "typescript": "7.0.2"
   },
   "license": "MIT"
